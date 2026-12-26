@@ -529,6 +529,64 @@
           "reason": "Awaiting whether to retain the curated one-page selection, expand to two pages, or replace named existing entries. Preserve current SafeLattice, Never Trust the Context, grasp recovery, and GTSfM entries until the user chooses."
         }
       }
+    },
+    {
+      "repository_id": 1497193007,
+      "repository": "nilakarthikesan/resource-constrained-qubit-readout",
+      "url": "https://github.com/nilakarthikesan/resource-constrained-qubit-readout",
+      "title": "Resource-Constrained Qubit Readout",
+      "stage": "offline_subset_baseline",
+      "source_commit": "c1590a6b07c05d8bf92a569939b0c310b1050fea",
+      "last_reviewed_on": "2026-12-26",
+      "evidence": [
+        {
+          "path": "README.md",
+          "commit": "c1590a6b07c05d8bf92a569939b0c310b1050fea",
+          "url": "https://github.com/nilakarthikesan/resource-constrained-qubit-readout/blob/c1590a6b07c05d8bf92a569939b0c310b1050fea/README.md"
+        },
+        {
+          "path": "src/qubit_readout_lab/baselines.py",
+          "commit": "c1590a6b07c05d8bf92a569939b0c310b1050fea",
+          "url": "https://github.com/nilakarthikesan/resource-constrained-qubit-readout/blob/c1590a6b07c05d8bf92a569939b0c310b1050fea/src/qubit_readout_lab/baselines.py"
+        },
+        {
+          "path": "reports/m1-20261214-v2/REPORT.md",
+          "commit": "c1590a6b07c05d8bf92a569939b0c310b1050fea",
+          "url": "https://github.com/nilakarthikesan/resource-constrained-qubit-readout/blob/c1590a6b07c05d8bf92a569939b0c310b1050fea/reports/m1-20261214-v2/REPORT.md"
+        }
+      ],
+      "intended_descriptions": {
+        "github_profile": "- [Resource-Constrained Qubit Readout](https://github.com/nilakarthikesan/resource-constrained-qubit-readout): Implemented five float64 readout baselines on 8,192 held-out QICK measurement records, with frozen models and provenance checks. Offline subset evaluation; calibration/precision sweeps and hardware validation remain pending.",
+        "repository_about": "Offline superconducting-qubit readout pipeline: five float64 baselines on 8,192 held-out QICK records; calibration/precision sweeps and hardware validation pending."
+      },
+      "target_status": {
+        "github_profile": {
+          "status": "verified",
+          "verified_on": "2026-12-26",
+          "source_commit": "c1590a6b07c05d8bf92a569939b0c310b1050fea"
+        },
+        "repository_about": {
+          "status": "verified",
+          "verified_on": "2026-12-26",
+          "source_commit": "c1590a6b07c05d8bf92a569939b0c310b1050fea"
+        },
+        "resume": {
+          "status": "pending_user_choice",
+          "reason": "Preserve curated resume pending existing selection decision; no source/PDF changes made."
+        },
+        "linkedin_projects": {
+          "status": "pending",
+          "reason": "Browser publication not completed in this run; check existing entries before adding."
+        },
+        "linkedin_about": {
+          "status": "pending",
+          "reason": "Review current paragraph alongside project entry before editing."
+        }
+      },
+      "limitations": [
+        "No hardware validation or established method superiority.",
+        "Only published baseline is described; local inspector/checkpoint work is not included."
+      ]
     }
   ],
   "reconciliation_rules": {
