@@ -10,6 +10,8 @@ My current research direction is paired agent evaluation: measuring wrong decisi
 
 ## Selected projects
 
+- [Resource-Constrained Qubit Readout](https://github.com/nilakarthikesan/resource-constrained-qubit-readout): Implemented five float64 readout baselines on 8,192 held-out QICK measurement records, with frozen models and provenance checks. Offline subset evaluation; calibration/precision sweeps and hardware validation remain pending.
+
 - [SafeLattice](https://github.com/nilakarthikesan/claw-eval-safelattice): Information-flow scoring for language model agent traces, developed as an extension of Claw-Eval.
 - [Never Trust the Context](https://github.com/nilakarthikesan/never-trust-the-context): A policy prototype for controlling how language model agents use untrusted context, with offline evaluation fixtures and regression tests.
 - [Grasp Recovery under Delayed Feedback](https://github.com/nilakarthikesan/grasp-recovery-under-delayed-feedback): Implemented a MuJoCo evaluation of grasp-recovery interventions under stale observations and response delay, with 400 pilot episodes and 88,728 matched branches. Preliminary simulation results show no completion advantage from latency-aware remedy selection over the latency-agnostic baseline.
