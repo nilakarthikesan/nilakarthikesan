@@ -575,8 +575,11 @@
           "reason": "Preserve curated resume pending existing selection decision; no source/PDF changes made."
         },
         "linkedin_projects": {
-          "status": "pending",
-          "reason": "Browser publication not completed in this run; check existing entries before adding."
+          "status": "verified",
+          "verified_on": "2026-12-27",
+          "project_id": "953149946",
+          "source_commit": "c1590a6b07c05d8bf92a569939b0c310b1050fea",
+          "note": "Browser save success and persisted description verified; no association assigned."
         },
         "linkedin_about": {
           "status": "pending",
